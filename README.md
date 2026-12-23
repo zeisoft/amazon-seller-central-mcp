@@ -70,11 +70,11 @@ npx add-mcp https://mcp.heymetra.com/mcp
 ### Or by hand
 
 <details>
-<summary><b>Claude</b> — Settings → Customize → Connectors → Add custom connector</summary>
+<summary><b>Claude</b> — Customize → Connectors, or Plugins</summary>
 
-Paste the address above into Settings → Customize → Connectors → Add custom connector.
+Paste the address above into Customize → Connectors, or Plugins.
 
-_On Team and Enterprise plans, an owner adds the connector for the whole organization under Organization settings → Connectors, and each member then connects to it._
+_On Team and Enterprise plans, an owner adds HeyMetra for the whole organization under Organization settings → Connectors, and each member then connects with their own account._
 
 Full walkthrough: [heymetra.com/mcp/claude/](https://heymetra.com/mcp/claude/)
 </details>
@@ -116,7 +116,7 @@ Full walkthrough: [heymetra.com/mcp/perplexity/](https://heymetra.com/mcp/perple
 claude mcp add --transport http heymetra https://mcp.heymetra.com/mcp
 ```
 
-_You can also add the server to a .mcp.json file at the project root. Run /mcp in a session to sign in and to check that it connected._
+_If you connected HeyMetra in Claude and Claude Code is signed in with the same Claude account, it is already there, shown as claude.ai HeyMetra under /mcp. Otherwise run the command, then /mcp in a session to sign in._
 
 Full walkthrough: [heymetra.com/mcp/claude-code/](https://heymetra.com/mcp/claude-code/)
 </details>
@@ -168,19 +168,19 @@ Full walkthrough: [heymetra.com/mcp/antigravity/](https://heymetra.com/mcp/antig
 
 ## What it may and may not touch
 
-Propose a change to this account. Nothing is sent until you approve it, and HeyMetra cannot undo it afterwards.
+Change this account. Your AI assistant asks you before each change, and HeyMetra cannot undo it afterwards.
 
 Permissions are switched on per connection, and one you leave off is a tool your assistant never sees.
 
 | Permission | What it covers | Changes anything? |
 |---|---|---|
-| **Full account access** | Lets your assistant read anything in this account to answer your questions. The figures are the provider's own, not ones HeyMetra has checked. It can also propose changes: none is applied until you approve it, and HeyMetra cannot undo one afterwards. | Yes — every change waits for your approval |
+| **Full account access** | Lets your assistant read anything in this account to answer your questions. The figures are the provider's own, not ones HeyMetra has checked. It can also make changes: your assistant asks you before each one, and HeyMetra cannot undo one afterwards. | Yes — every change waits for your approval |
 
 <details>
 <summary>What each permission lets an assistant do, in full</summary>
 
 - Ask anything about this account and get the answer from its live data. Reads only, and the figures are the provider's own rather than ones HeyMetra has checked.
-- Propose a change to this account. Nothing is sent until you approve it, and HeyMetra cannot undo it afterwards.
+- Change this account. Your AI assistant asks you before each change, and HeyMetra cannot undo it afterwards.
 </details>
 
 Anything that would change something comes back as a proposal you approve. Nothing is applied before your yes, and only on an account you connected with permission to change it. [How that works](https://heymetra.com/security/).
@@ -207,7 +207,7 @@ Anything that would change something comes back as a proposal you approve. Nothi
 
 ## What HeyMetra reads from Amazon Seller Central
 
-In beta. Choose the Amazon store you sell in, sign in to Seller Central and approve HeyMetra there; no key to copy. Then ask from your assistant about sales and units by day, week or month, orders, FBA inventory, and the fees and payouts Amazon reports. When you connect, you choose whether your assistant may also propose changes, such as a listing's price or quantity, and every change it proposes waits for your approval.
+Choose the Amazon store you sell in, sign in to Seller Central and approve HeyMetra there; no key to copy. Then ask from your assistant about sales and units by day, week or month, orders, FBA inventory, and the fees and payouts Amazon reports. When you connect, you choose whether your assistant may also make changes, such as a listing's price or quantity. It asks you before each one.
 
 <details>
 <summary>About Amazon Seller Central</summary>
